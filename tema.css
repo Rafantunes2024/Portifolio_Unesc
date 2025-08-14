@@ -1,0 +1,207 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6f8;
+    color: #333;
+}
+
+
+header {
+    background-color: #ff9800;
+    color: white;
+    padding: 10px;
+    text-align: center;
+}
+
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+header h1 {
+    margin-bottom: 10px;
+}
+
+header nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+    font-weight: bold;
+}
+
+header nav a:hover {
+    text-decoration: underline;
+}
+
+
+
+.personagens {
+    padding: 20px;
+}
+
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.card {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    padding: 15px;
+    text-align: center;
+    transition: transform 0.2s;
+    width: 200px;
+    flex-shrink: 0;
+    flex-grow: 0;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card img {
+    width: 120px;
+    height: auto;
+    margin-bottom: 10px;
+}
+
+.card h3 {
+    color: #ff9800;
+    margin-bottom: 5px;
+}
+
+.card p {
+    font-size: 14px;
+    color: #555;
+}
+
+
+
+
+/*para personalizaçoes mais expecificas//
+
+
+/* Imagem do Piu-Piu */
+.piu-piu-img {
+    margin-top: 23px; 
+}
+
+/* Texto do Piu-Piu */
+.piu-piu-text {
+    margin-top: px; 
+}
+
+
+/* Imagem do Pernalonga */
+.pernalonga-img {
+    
+}
+
+/* Texto do Pernalonga */
+.pernalonga-text {
+    
+}
+
+/* Imagem do Patolino */
+.patolino-img {
+    
+}
+
+/* Texto do Patolino */
+.patolino-text {
+   
+}
+
+/* Imagem do Frajola */
+.frajola-img {
+           
+    height: auto;   
+    display: block;   
+    margin: 0 auto; 
+}
+
+/* Texto do Frajola */
+.card .frajola-img {
+    width: 110px ;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+/* Imagem do Taz */
+.taz-img {
+     margin-top: 27px; 
+}
+
+.taz-h3 {
+    margin-top: 3px; 
+}
+
+/* Texto do Taz */
+.taz-text {
+    margin-top: 5px
+}
+
+
+
+/* Caixa de informação */
+.info-box {
+    background: white;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.info-box h2 {
+    color: #ff9800;
+    margin-bottom: 10px;
+}
+
+.info-box ul {
+    padding-left: 20px;
+}
+
+
+.botao {
+    display: block;       
+    width: fit-content;       
+    text-decoration: none;
+    font-size: 21px;
+    color: #f4f6f8;
+    text-align: center;
+    padding: 2rem 4rem;
+    margin: 20px auto;       
+    background-color: #ff9800;
+    border-radius: 8px;
+}
+
+.botao:hover{
+     box-shadow: 0 10px 20px #ffea2c;
+    transform: translateY(-10px)scale(1.03);
+}
+
+.card:hover{
+     box-shadow: 0 10px 20px #ff9800;
+    transform: translateY(-10px)scale(1.03);
+}
+
+footer {
+    background-color: #0051ff;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 150px;
+}
